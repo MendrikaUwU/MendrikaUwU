@@ -1,6 +1,23 @@
-#Mendrika
-##Telecommunications & Network Security | Linux | AI
+# Hi, I'm Mendrika 👋
 
-Master's graduate in Telecommunications and Security, interested in Linux system administration, network infrastructure, cybersecurity, and applied artificial intelligence.
+## About Me
+[Professional introduction]
 
-I enjoy exploring technical challenges, building practical projects, and developing solutions that combine networking, security, and intelligent systems.
+## Technical Interests
+- Linux System Administration
+- Computer Networking
+- Cybersecurity
+- Artificial Intelligence
+
+## Featured Projects
+- IPS – Intelligent Intrusion Prevention System
+- LIRA – Learning Intrusion Reasoning Agent
+
+## Technologies & Tools
+[Technologies actually used]
+
+## Currently Learning
+[Current learning areas]
+
+## Contact
+[Professional links]
