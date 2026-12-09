@@ -1,23 +1,49 @@
 # Hi, I'm Mendrika 👋
 
-## About Me
-[Professional introduction]
+### Linux & Network Security | Telecommunications | Applied AI
 
-## Technical Interests
-- Linux System Administration
-- Computer Networking
-- Cybersecurity
-- Artificial Intelligence
+I'm a Master's graduate in Telecommunications and Security, interested in Linux system administration, network infrastructure, cybersecurity, and applied artificial intelligence.
 
-## Featured Projects
-- IPS – Intelligent Intrusion Prevention System
-- LIRA – Learning Intrusion Reasoning Agent
+I enjoy exploring technical challenges, building practical projects, and developing solutions that combine networking, security, and intelligent systems.
 
-## Technologies & Tools
-[Technologies actually used]
+## 🎓 Background
 
-## Currently Learning
-[Current learning areas]
+- Master's degree in Telecommunications and Security.
+- Academic research focused on intelligent intrusion prevention for VoIP communications.
+- Interested in international remote opportunities in Linux administration, networking, and cybersecurity.
 
-## Contact
-[Professional links]
+## 🛠️ Technical Interests
+
+- **Linux:** System administration, server management, and security.
+- **Networking:** Network infrastructure, protocols, and troubleshooting.
+- **Cybersecurity:** Network security, intrusion detection and prevention.
+- **Artificial Intelligence:** Machine learning and AI-assisted security solutions.
+
+## 🚀 Featured Projects
+
+### LIRA – Learning Intrusion Reasoning Agent
+
+An AI-assisted cybersecurity project combining hybrid machine learning detection with LLM-based threat explanations.
+
+[View Repository](https://github.com/MendrikaUwU/LIRA)
+
+### Intelligent Intrusion Prevention System (IPS)
+
+Master's research project focused on designing an intelligent intrusion prevention system for VoIP communications using machine learning.
+
+*Documentation and implementation details coming soon.*
+
+## 📚 Currently Learning
+
+- Linux system administration and server security.
+- Network configuration and troubleshooting.
+- Practical cybersecurity techniques.
+- Python and automation for system administration.
+
+## 🎯 Professional Goals
+
+Building practical skills and a technical portfolio to pursue international remote opportunities in Linux administration, network operations, and cybersecurity.
+
+## 📫 Connect With Me
+
+- LinkedIn : [Mendrika RAKOTONJANAHARY](https://www.linkedin.com/in/mendrika-rakotonjanahary)
