@@ -1,4 +1,4 @@
-# Hi, I'm Mendrika 👋
+# Hi, I'm MendrikaUwU 👋
 
 ### Linux & Network Security | Telecommunications | Applied AI
 
