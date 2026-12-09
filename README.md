@@ -23,7 +23,15 @@ I enjoy exploring technical challenges, building practical projects, and develop
 
 ### LIRA – Learning Intrusion Reasoning Agent
 
-An AI-assisted cybersecurity project combining hybrid machine learning detection with LLM-based threat explanations.
+An AI-assisted network intrusion investigation prototype combining Random Forest classification with LLM-guided analysis.
+
+Technologies: Python, Scikit-learn, FastAPI, HTML, CSS, JavaScript.
+
+Key features: Network-flow analysis, AI-assisted investigation, evidence-based reporting and PDF export.
+
+Approach: Machine Learning detects. LLM investigates, explains and guides.
+
+Developed as an applied AI and cybersecurity project for the Meta Global AI Developer Hackathon.
 
 [View Repository](https://github.com/MendrikaUwU/LIRA)
 
